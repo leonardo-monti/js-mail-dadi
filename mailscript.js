@@ -6,3 +6,11 @@ const mailInvitati = [
 ];
 
 const userMail = prompt("Inserisci qui la tua Mail")
+
+let inLista = false;
+
+for (let i = 0; i < mailInvitati.length; i++) {
+    if (userMail === mailInvitati[i]) {
+        inLista = true;
+    }
+}
